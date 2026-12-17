@@ -83,7 +83,7 @@ AquaNexus, dalış sonrası analiz için bir görevin her milisaniyesini yakalam
 
 ---
 
-## �️ Proje Yapısı
+## •️ Proje Yapısı
 
 Proje, profesyonel geliştirme standartlarını ve sorumlulukların net bir şekilde ayrılmasını teşvik edecek şekilde organize edilmiştir, böylece kod tabanı karmaşıklığı artsa bile okunabilir kalır.
 
